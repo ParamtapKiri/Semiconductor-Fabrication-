@@ -1,0 +1,11 @@
+semisim_env/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+plots/
+results/
+*.png
+*.csv
+*.egg-info/
+.DS_Store
